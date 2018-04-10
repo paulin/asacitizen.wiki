@@ -8,8 +8,8 @@
 5. As a Citizen I want my news uncensored so that I can judge my country fairly
 6. As a Citizen I want to meet with other People and Citizens so that we can organize
 7. As a Citizen I want to complain to the Government without fear of consequences so that we can improve the Country
-8. As a Citizen I want to own a weapon : Amendment 2
-9. As a Citizen I want to join a militia :Amendment 3
+8. As a Citizen I want to own a weapon. _Amendment 2_
+9. As a Citizen I want to join a militia. _Amendment 3_
 
 As a Citizen I do NOT want to house soldiers without my consent
 Amendment 4
