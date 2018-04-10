@@ -1,4 +1,4 @@
-# Citizen 
+* # Citizen 
 * As a Citizen I want to belong to a State.
 * As a Citizen I want my votes to be delegated to an Elector so that they can make the best decision.
 * As a Citizen I want to be able to partake in any religion. _Amendment 1_
@@ -39,31 +39,29 @@
 * * _Amendment 13_
 * * _Amendment 15_
 * * _Amendment 19_
+### Deprecated _Amendment 21_ removes this and gives this power to States
 * As a Citizen I do not want to manufacture liquor. _Amendment 18_
 * As a Citizen I do not want to sell liquor. _Amendment 18_
 * As a Citizen I do not want to transport liquor. _Amendment 18_
-Amendment 21 removes this and gives this power to States
-Amendment 24
-As a Citizen I want to vote for President, Vice President, Electors, Senators, or Representatives regardless if I have paid my taxes
-Amendment 25
-As a Citizen I want to vote when I am 18
-As a Citizen I want to know all the Yeas and Nays of members of Congress for voting in a rejected bill
-Article 1, Section 7
-As a Citizen I want to only be in jail when charged with a crime
-Article 1, Section 9, Clause 2
-As a Citizen I want to only be tried for laws that existed at the time that a potential crime was committed
-Article 1, Section 9, Clause 3
-As a Citizen I want to be taxed based on census so that a portion of my wealth can go toward the common goals of the United States
-Amendment 16
-As a Citizen I don’t want to have any good exported to be taxes
-Article 1, Section 9, Clause 5
-As a Citizens I want to any criminal crime against me to be tried by a jury
-Article 3, Section 2, Clause 3
-As a Citizens I want to any criminal crime against me to be held in the State where the crime was accused
-Article 3, Section 2, Clause 3
-As a Citizen I want to only be convicted of treason with two or more witnesses confess in open court
-Article 3, Section 3, Clause 1
-As a Citizen of one State I don’t want to be discriminated against by another State
-Article 4, Section 2, Clause 1
-As a Citizen I do not want any religious test to become hold an Office, be an Officer of the United States
-Article 6, Clause 2
+
+
+## Amendment 24
+* As a Citizen I want to vote for President, Vice President, Electors, Senators, or Representatives regardless if I have paid my taxes
+
+## Amendment 25
+* As a Citizen I want to vote when I am 18
+* As a Citizen I want to know all the Yeas and Nays of members of Congress for voting in a rejected bill
+
+## Article 1, Section 7
+* As a Citizen I want to only be in jail when charged with a crime
+## Article 1, Section 9, Clause 2
+* As a Citizen I want to only be tried for laws that existed at the time that a potential crime was committed
+## Article 1, Section 9, Clause 3
+* As a Citizen I want to be taxed based on census so that a portion of my wealth can go toward the common goals of the United States
+## Amendment 16
+* As a Citizen I don’t want to have any good exported to be taxes. _Article 1, Section 9, Clause 5_
+* As a Citizens I want to any criminal crime against me to be tried by a jury. _Article 3, Section 2, Clause 3_
+* As a Citizens I want to any criminal crime against me to be held in the State where the crime was accused. _Article 3, Section 2, Clause 3_
+* As a Citizen I want to only be convicted of treason with two or more witnesses confess in open court. _Article 3, Section 3, Clause 1_
+* As a Citizen of one State I don’t want to be discriminated against by another State. _Article 4, Section 2, Clause 1_
+* As a Citizen I do not want any religious test to become hold an Office, be an Officer of the United States _Article 6, Clause 2_
