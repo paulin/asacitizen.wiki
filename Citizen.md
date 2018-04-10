@@ -1,21 +1,19 @@
 # Citizen 
-1. As a Citizen I want to belong to a State
-2. As a Citizen I want my votes to be delegated to an Elector so that they can make the best decision
+1. As a Citizen I want to belong to a State.
+2. As a Citizen I want my votes to be delegated to an Elector so that they can make the best decision.
 
 ## Amendment 1
-3. As a Citizen I want to be able to partake in any religion
-4. As a Citizen I want to be able to speak freely
-5. As a Citizen I want my news uncensored so that I can judge my country fairly
-6. As a Citizen I want to meet with other People and Citizens so that we can organize
-7. As a Citizen I want to complain to the Government without fear of consequences so that we can improve the Country
+3. As a Citizen I want to be able to partake in any religion.
+4. As a Citizen I want to be able to speak freely.
+5. As a Citizen I want my news uncensored so that I can judge my country fairly.
+6. As a Citizen I want to meet with other People and Citizens so that we can organize.
+7. As a Citizen I want to complain to the Government without fear of consequences so that we can improve the Country.
 8. As a Citizen I want to own a weapon. _Amendment 2_
 9. As a Citizen I want to join a militia. _Amendment 3_
-
-As a Citizen I do NOT want to house soldiers without my consent
-Amendment 4
-As a Citizen I want to have myself searched only if there is probable cause
-As a Citizen I want to have my property searched or seized only if there is probable cause
-As a Citizen I want to be considered innocent until proven guilty so that I do not have to live in fear of being judged
+10. As a Citizen I do NOT want to house soldiers without my consent. _Amendment 4_
+11. As a Citizen I want to have myself searched only if there is probable cause. _Amendment 4_ 
+12. As a Citizen I want to have my property searched or seized only if there is probable cause. _Amendment 4_
+13. As a Citizen I want to be considered innocent until proven guilty so that I do not have to live in fear of being judged. _Amendment 4_
 Amendment 5
 As a Citizen I want to be part of a Jury
 As a Citizen I want to have a trial for any crime I am accused of
