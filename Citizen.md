@@ -1,45 +1,66 @@
-* # Citizen 
+# Citizen 
 * As a Citizen I want to belong to a State.
 * As a Citizen I want my votes to be delegated to an Elector so that they can make the best decision.
 * As a Citizen I want to be able to partake in any religion. _Amendment 1_
 * As a Citizen I want to be able to speak freely. _Amendment 1_
 * As a Citizen I want my news uncensored so that I can judge my country fairly. _Amendment 1_
 * As a Citizen I want to meet with other People and Citizens so that we can organize. _Amendment 1_
-* As a Citizen I want to complain to the Government without fear of consequences so that we can improve the Country. _Amendment 1_
-* As a Citizen I want to own a weapon. _Amendment 2_
-* As a Citizen I want to join a militia. _Amendment 3_
+##Amendment 1
+* As a Citizen I want to complain to the Government without fear of consequences so that we can improve the Country. 
+
+##Amendment 2#
+* As a Citizen I want to own a weapon. 
+
+##Amendment 3
+* As a Citizen I want to join a militia. 
+
+##Amendment 4
 * As a Citizen I do NOT want to house soldiers without my consent. _Amendment 4_
 * As a Citizen I want to have myself searched only if there is probable cause. _Amendment 4_ 
 * As a Citizen I want to have my property searched or seized only if there is probable cause. _Amendment 4_
-* As a Citizen I want to be considered innocent until proven guilty so that I do not have to live in fear of being judged. _Amendment 4_
-* As a Citizen I want to be part of a Jury. _Amendment 5_
-* As a Citizen I want to have a trial for any crime I am accused of. _Amendment 5_
-* As a Citizen I want to be tried by a Jury. _Amendment 5_
-* As a Citizen I want to be tried only once per crime. _Amendment 5_
-* As a Citizen I do NOT want to be a witness against myself in a crime. _Amendment 5_
-* As a Citizen I do NOT want my property removed without a proper trial. _Amendment 5_
-* As a Citizen I do NOT want my life removed without a proper trial. _Amendment 5_
-* As a Citizen I do NOT want my liberty removed without a proper trial. _Amendment 5_
-* As a Citizen I want fair compensation for my property if it is taken for public property. _Amendment 5_
-* As a Citizen I want trials to be fast and public. _Amendment 6_
-* As a Citizen I want to know what I am accused of if I am arrested. _Amendment 6_
-* As a Citizen I want the trial to be held where the crime was committed. _Amendment 6_
-* As a Citizen I want to have counsel to help me defend myself from crimes I am accused of. _Amendment 6_
-* As a Citizen I want a process for finding witnesses who can speak in my favor. _Amendment 6_
-* As a Citizen I want a trial for any crime over $20. _Amendment 7_
-* As a Citizen I want the rules of common law to decide if my previous trials can be  re-examined in any other courts. _Amendment 7_
-* As a Citizen I want bail to be reasonable so that I might pay it and continue with my life before a court hearing. _Amendment 8_
-* As a Citizen I want fines to be reasonable so that I am still an effective Citizen. _Amendment 8_
-* As a Citizen I want punishments to be reasonable so that I may continue living after the punishment. _Amendment 8_
-* As a Citizen I want to have unmentioned rights protected by the government even if they are not mentioned. _Amendment 9_
-* As a Citizen I want all extra powers to be managed by the State I live in and not the Country. _Amendment 10_
-* As a Citizen I want to be protected from slavery. _Amendment 13_
-* As a Citizen I want to be protected from involuntary servitude. _Amendment 13_
+* As a Citizen I want to be considered innocent until proven guilty so that I do not have to live in fear of being judged. 
+
+##Amendment 5
+* As a Citizen I want to be part of a Jury. 
+* As a Citizen I want to have a trial for any crime I am accused of. 
+* As a Citizen I want to be tried by a Jury. 
+* As a Citizen I want to be tried only once per crime. 
+* As a Citizen I do NOT want to be a witness against myself in a crime. 
+* As a Citizen I do NOT want my property removed without a proper trial.
+* As a Citizen I do NOT want my life removed without a proper trial. 
+* As a Citizen I do NOT want my liberty removed without a proper trial. 
+* As a Citizen I want fair compensation for my property if it is taken for public property. 
+## Amendment 6
+* As a Citizen I want trials to be fast and public. 
+* As a Citizen I want to know what I am accused of if I am arrested. 
+* As a Citizen I want the trial to be held where the crime was committed.
+* As a Citizen I want to have counsel to help me defend myself from crimes I am accused of.
+* As a Citizen I want a process for finding witnesses who can speak in my favor.
+
+## Amendment 7
+* As a Citizen I want a trial for any crime over $20. 
+* As a Citizen I want the rules of common law to decide if my previous trials can be  re-examined in any other courts.
+
+## Amendment 8
+* As a Citizen I want bail to be reasonable so that I might pay it and continue with my life before a court hearing.
+* As a Citizen I want fines to be reasonable so that I am still an effective Citizen.
+* As a Citizen I want punishments to be reasonable so that I may continue living after the punishment.
+
+## Amendment 9
+* As a Citizen I want to have unmentioned rights protected by the government even if they are not mentioned. 
+
+## Amendment 10
+* As a Citizen I want all extra powers to be managed by the State I live in and not the Country.
+
+## Amendment 13
+* As a Citizen I want to be protected from slavery.
+* As a Citizen I want to be protected from involuntary servitude.
 * As a Citizen I want to have the power to vote for Electors, Senators, and Representatives regardless of race, color, servitude, or gender. 
 * * _Amendment 13_
 * * _Amendment 15_
 * * _Amendment 19_
-### Deprecated _Amendment 21_ removes this and gives this power to States
+
+### Amendment 18 Deprecated _Amendment 21_ removes this and gives this power to States
 * As a Citizen I do not want to manufacture liquor. _Amendment 18_
 * As a Citizen I do not want to sell liquor. _Amendment 18_
 * As a Citizen I do not want to transport liquor. _Amendment 18_
@@ -55,10 +76,10 @@
 ## Article 1, Section 7
 * As a Citizen I want to only be in jail when charged with a crime
 ## Article 1, Section 9, Clause 2
-* As a Citizen I want to only be tried for laws that existed at the time that a potential crime was committed
-## Article 1, Section 9, Clause 3
-* As a Citizen I want to be taxed based on census so that a portion of my wealth can go toward the common goals of the United States
 ## Amendment 16
+* As a Citizen I want to be taxed based on census so that a portion of my wealth can go toward the common goals of the United States
+
+* As a Citizen I want to only be tried for laws that existed at the time that a potential crime was committed _ Article 1, Section 9, Clause 3_
 * As a Citizen I don’t want to have any good exported to be taxes. _Article 1, Section 9, Clause 5_
 * As a Citizens I want to any criminal crime against me to be tried by a jury. _Article 3, Section 2, Clause 3_
 * As a Citizens I want to any criminal crime against me to be held in the State where the crime was accused. _Article 3, Section 2, Clause 3_
