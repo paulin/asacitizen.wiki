@@ -39,9 +39,9 @@
 * * _Amendment 13_
 * * _Amendment 15_
 * * _Amendment 19_
-*As a Citizen I do not want to manufacture liquor. _Amendment 18_
-*As a Citizen I do not want to sell liquor. _Amendment 18_
-*As a Citizen I do not want to transport liquor. _Amendment 18_
+* As a Citizen I do not want to manufacture liquor. _Amendment 18_
+* As a Citizen I do not want to sell liquor. _Amendment 18_
+* As a Citizen I do not want to transport liquor. _Amendment 18_
 Amendment 21 removes this and gives this power to States
 Amendment 24
 As a Citizen I want to vote for President, Vice President, Electors, Senators, or Representatives regardless if I have paid my taxes
