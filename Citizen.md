@@ -5,10 +5,10 @@
 * As a Citizen I want to be able to speak freely. _Amendment 1_
 * As a Citizen I want my news uncensored so that I can judge my country fairly. _Amendment 1_
 * As a Citizen I want to meet with other People and Citizens so that we can organize. _Amendment 1_
-##Amendment 1
+## Amendment 1
 * As a Citizen I want to complain to the Government without fear of consequences so that we can improve the Country. 
 
-##Amendment 2#
+## Amendment 2
 * As a Citizen I want to own a weapon. 
 
 ##Amendment 3
