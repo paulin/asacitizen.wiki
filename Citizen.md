@@ -33,16 +33,15 @@
 * As a Citizen I want punishments to be reasonable so that I may continue living after the punishment. _Amendment 8_
 * As a Citizen I want to have unmentioned rights protected by the government even if they are not mentioned. _Amendment 9_
 * As a Citizen I want all extra powers to be managed by the State I live in and not the Country. _Amendment 10_
-Amendment 13
-As a Citizen I want to be protected from slavery 
-As a Citizen I want to be protected from involuntary servitude 
-As a Citizen I want to have the power to vote for Electors, Senators, and Representatives
-Amendment 15: Regardless of race, color, or servitude
-Amendment 19: Regardless of gender
-Amendment 18
-As a Citizen I do not want to manufacture liquor
-As a Citizen I do not want to sell liquor
-As a Citizen I do not want to transport liquor
+* As a Citizen I want to be protected from slavery. _Amendment 13_
+* As a Citizen I want to be protected from involuntary servitude. _Amendment 13_
+* As a Citizen I want to have the power to vote for Electors, Senators, and Representatives regardless of race, color, servitude, or gender. 
+**_Amendment 13_
+**_Amendment 15_
+**_Amendment 19_
+*As a Citizen I do not want to manufacture liquor. _Amendment 18_
+*As a Citizen I do not want to sell liquor. _Amendment 18_
+*As a Citizen I do not want to transport liquor. _Amendment 18_
 Amendment 21 removes this and gives this power to States
 Amendment 24
 As a Citizen I want to vote for President, Vice President, Electors, Senators, or Representatives regardless if I have paid my taxes
