@@ -36,9 +36,9 @@
 * As a Citizen I want to be protected from slavery. _Amendment 13_
 * As a Citizen I want to be protected from involuntary servitude. _Amendment 13_
 * As a Citizen I want to have the power to vote for Electors, Senators, and Representatives regardless of race, color, servitude, or gender. 
-**_Amendment 13_
-**_Amendment 15_
-**_Amendment 19_
+* *_Amendment 13_
+* *_Amendment 15_
+* *_Amendment 19_
 *As a Citizen I do not want to manufacture liquor. _Amendment 18_
 *As a Citizen I do not want to sell liquor. _Amendment 18_
 *As a Citizen I do not want to transport liquor. _Amendment 18_
